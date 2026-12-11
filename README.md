@@ -1,5 +1,4 @@
-# Exp:2 - GENERATION OF LEXICAL TOKENS LEX FLEX TOOL
-
+# Exp:2 -Implementation of Lexical Analyzer using LEX Tool
 
 ### NAME: Lorena Avelyn R
 ### REG NO : 212224040174
